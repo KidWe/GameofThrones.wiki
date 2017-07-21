@@ -1,0 +1,1 @@
+House Baratheon 目前仅剩一个私生子 Grendy
